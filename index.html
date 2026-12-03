@@ -53,6 +53,7 @@ table.sched { width: 100%; border-collapse: collapse; font-size: 14px; border-to
 .sched .s-name { font-weight: 700; color: #1d4a3a; }
 .sched .s-name a { text-decoration: underline; text-decoration-color: #8db8a0; text-underline-offset: 3px; }
 .sched .s-room { display: block; font-size: 12.5px; color: #4e5a54; }
+.sched .s-time { display: block; font-size: 12px; font-weight: 600; color: #2f6a50; font-variant-numeric: tabular-nums; }
 .toc { list-style: none; margin: 0 0 8px; padding: 0; display: grid; gap: 6px; }
 @media (max-width: 480px) { table.sched { font-size: 13px; } .sched td.t { width: 58px; padding: 6px 3px; font-size: 12px; white-space: normal; } .sched td { padding: 6px 5px; } }
 @media (min-width: 640px) { .toc { grid-template-columns: 1fr 1fr; } }
@@ -148,10 +149,9 @@ table.sched { width: 100%; border-collapse: collapse; font-size: 14px; border-to
 <section class="block" id="schedule">
   <h2 class="sec-title">학술대회 전체 일정</h2>
   <table class="sched"><thead><tr><th class="th-t">시간</th><th class="soc">한국경제지리학회<span class="soc-r">R관 104호</span></th><th class="soc">국제지역학회<span class="soc-r">R관 110호</span></th></tr></thead><tbody>
-<tr class=""><td class="t">12:00-13:00</td><td class="split empty"></td><td class="split"><span class="s-name">국제지역학회 이사회</span></td></tr>
+<tr class=""><td class="t">11:30-13:00</td><td class="split"><span class="s-name">한국경제지리학회 이사회</span></td><td class="split"><span class="s-name">국제지역학회 이사회</span><span class="s-time">12:00-13:00</span></td></tr>
 <tr class=""><td class="t">13:00-13:15</td><td colspan="2" class="both">추계학술대회 등록</td></tr>
-<tr class=""><td class="t">13:15-13:25</td><td class="split empty"></td><td class="split"><span class="s-name">글로벌경영대상 시상식</span></td></tr>
-<tr class=""><td class="t">13:25-13:30</td><td colspan="2" class="both">개회식</td></tr>
+<tr class=""><td class="t">13:15-13:30</td><td class="split"><span class="s-name">개회식</span></td><td class="split"><span class="s-name">글로벌경영대상 시상식</span><span class="s-time">13:15-13:25</span><span class="s-name">개회식</span><span class="s-time">13:25-13:30</span></td></tr>
 <tr class=""><td class="t">13:30∼15:20</td><td class="split"><span class="s-label">특별세션 1.</span><span class="s-name"><a href="#special1">텍스트 분석과 경제지리 연구</a></span><span class="s-room">(주관기관: 한국경제지리학회)</span></td><td class="split"><span class="s-name"><a href="#regional_general">국제지역학회 일반세션</a></span></td></tr>
 <tr class="rest"><td class="t">15:20∼15:30</td><td colspan="2" class="both">휴식</td></tr>
 <tr class=""><td class="t">15:30∼17:10</td><td class="split"><span class="s-name"><a href="#kegs_general">한국경제지리학회 일반세션</a></span></td><td class="split"><span class="s-label">특별세션 2.</span><span class="s-name"><a href="#special2">국토대전환 시대, 초광역 협력과 수도권의 역할</a></span><span class="s-room">(주관기관: 경기연구원)</span></td></tr>
